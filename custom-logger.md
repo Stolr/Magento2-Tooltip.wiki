@@ -19,13 +19,6 @@ namespace NameSpace\Module\Logger;
 class Handler extends \Magento\Framework\Logger\Handler\Base
 {
     /**
-     * Logging level
-     * 
-     * @var integer
-     */
-    protected $loggerType = Logger::INFO;
-
-    /**
      * File name
      * 
      * @var string
