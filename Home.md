@@ -18,3 +18,8 @@
 # Autres
 
 * [Coding Standars] (coding-standard)
+
+
+# Erreur :
+
+* [Incorrect table name '', query was: INSERT INTO `` () VALUES () [] []](error-sql-tablevide)
