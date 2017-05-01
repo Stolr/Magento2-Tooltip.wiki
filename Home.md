@@ -10,6 +10,7 @@
 # Infos utiles
 
 * [Logger tous les events](logger-event)
+* [Changer le pass admin](change-admin-ass)
 
 # Outils 
 
